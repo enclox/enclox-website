@@ -224,3 +224,15 @@ footer a:hover { color: var(--amber); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* privacy page */
+.policy { max-width: 46rem; padding-bottom: 3rem; }
+.policy h1 { margin: 3.5rem 0 1.5rem; font: 600 1.9rem/1.2 var(--sans); letter-spacing: -.01em; }
+.policy .lede { margin: 0 0 1rem; }
+.policy section { padding: 2.25rem 0; }
+.policy h2 { margin-bottom: 1.1rem; }
+.policy p, .policy li { color: color-mix(in oklab, var(--fg) 85%, var(--dim)); }
+.policy ul { padding-left: 1.2rem; }
+.policy li { margin: .35rem 0; }
+.policy a { color: var(--amber); }
+.policy a:hover { text-decoration: underline; }

@@ -312,7 +312,7 @@ export default function App() {
 
       <footer>
         <span>[enclox]</span>
-        <span>sealed, self-hosted, yours · 2026</span>
+        <span>sealed, self-hosted, yours · 2026 · <a href="privacy/">privacy</a></span>
       </footer>
     </>
   )
