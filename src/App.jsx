@@ -11,6 +11,22 @@ const LOGO = [
   '╚══════╝╚═╝  ╚═══╝ ╚═════╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝',
 ]
 
+const INSTALL = 'curl -fsSL https://enclox.com/install.sh | sh'
+
+function Install() {
+  const [copied, setCopied] = useState(false)
+  const copy = () => navigator.clipboard.writeText(INSTALL).then(() => {
+    setCopied(true)
+    setTimeout(() => setCopied(false), 1200)
+  })
+  return (
+    <div className="line">
+      <code>{INSTALL}</code>
+      <button className="ghost" onClick={copy}>{copied ? 'copied' : 'copy'}</button>
+    </div>
+  )
+}
+
 // Dummy apps for the ticker under the hero.
 const APPS = ['weekly-tracker', 'invoice-scanner', 'support-bot', 'expense-report', 'standup-digest', 'contract-search', 'shift-planner', 'onboarding-checklist']
 
@@ -213,6 +229,8 @@ export default function App() {
             <li>one microVM per app</li>
             <li>no keys in code</li>
           </ul>
+          <Install />
+          <p className="note">Linux on x86_64 with KVM. <a href="https://github.com/enclox/enclox-website/releases/latest">Download the release</a></p>
         </div>
 
         <div className="ticker" aria-hidden="true">
